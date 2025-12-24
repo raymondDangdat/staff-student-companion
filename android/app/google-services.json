@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "288264425602",
+    "project_id": "staff-and-student-companion",
+    "storage_bucket": "staff-and-student-companion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288264425602:android:eeac577086e8d5b0e3e49b",
+        "android_client_info": {
+          "package_name": "com.student.staff.companion.student_and_staff_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKnlioZYU9CaDNREZR2d09JgF1GMK1MUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
